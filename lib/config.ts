@@ -7,15 +7,15 @@ export const CREATE_SESSION_ENDPOINT = "/api/create-session";
 
 export const STARTER_PROMPTS: StartScreenPrompt[] = [
   {
-    label: "What can you do?",
-    prompt: "What can you do?",
+    label: "What is AgentKit Amazing?",
+    prompt: "What is AgentKit Amazing and what can you do?",
     icon: "circle-question",
   },
 ];
 
-export const PLACEHOLDER_INPUT = "Ask anything...";
+export const PLACEHOLDER_INPUT = "Ask AgentKit Amazing anything...";
 
-export const GREETING = "How can I help you today?";
+export const GREETING = "I'm AgentKit Amazing! How can I assist you today?";
 
 export const getThemeConfig = (theme: ColorScheme): ThemeOption => ({
   color: {

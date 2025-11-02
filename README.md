@@ -1,10 +1,11 @@
-# ChatKit Starter Template
+# AgentKit Amazing
 
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![NextJS](https://img.shields.io/badge/Built_with-NextJS-blue)
 ![OpenAI API](https://img.shields.io/badge/Powered_by-OpenAI_API-orange)
+![Vercel](https://img.shields.io/badge/Deploy_on-Vercel-black)
 
-This repository is the simplest way to bootstrap a [ChatKit](http://openai.github.io/chatkit-js/) application. It ships with a minimal Next.js UI, the ChatKit web component, and a ready-to-use session endpoint so you can experiment with OpenAI-hosted workflows built using [Agent Builder](https://platform.openai.com/agent-builder).
+AgentKit Amazing is a production-ready AI ChatKit application powered by OpenAI's ChatKit and Agent Builder. It features a beautiful, modern UI built with Next.js and is ready to deploy to Vercel in minutes.
 
 ## What You Get
 
@@ -59,6 +60,41 @@ npm run build
 ```
 
 Before deploying your app, you need to verify the domain by adding it to the [Domain allowlist](https://platform.openai.com/settings/organization/security/domain-allowlist) on your dashboard.
+
+#### Deploy to Vercel
+
+This app is configured for easy deployment to Vercel:
+
+1. **Push your code to GitHub**
+   ```bash
+   git init
+   git add .
+   git commit -m "Initial commit"
+   git remote add origin <your-github-repo-url>
+   git push -u origin main
+   ```
+
+2. **Import project to Vercel**
+   - Go to [vercel.com](https://vercel.com)
+   - Click "Import Project"
+   - Select your GitHub repository
+
+3. **Configure environment variables**
+   In the Vercel project settings, add these environment variables:
+   - `OPENAI_API_KEY` - Your OpenAI API key
+   - `NEXT_PUBLIC_CHATKIT_WORKFLOW_ID` - Your ChatKit workflow ID
+   - (Optional) `CHATKIT_API_BASE` - Custom API base URL if needed
+
+4. **Deploy**
+   - Click "Deploy"
+   - Wait for the build to complete
+   - Your app will be live!
+
+5. **Domain verification**
+   - After deployment, go to your Vercel deployment URL
+   - Add this URL to your OpenAI [Domain allowlist](https://platform.openai.com/settings/organization/security/domain-allowlist)
+
+**Note:** The app is pre-configured with `vercel.json` for optimal deployment settings.
 
 ## Customization Tips
 

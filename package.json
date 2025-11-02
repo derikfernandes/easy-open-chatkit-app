@@ -1,6 +1,7 @@
 {
   "name": "agentkit-amazing",
   "version": "0.1.0",
+  "description": "AgentKit Amazing - AI ChatKit Application",
   "private": true,
   "scripts": {
     "dev": "unset OPENAI_API_KEY && next dev",
